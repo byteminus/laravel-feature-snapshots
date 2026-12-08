@@ -1,0 +1,18 @@
+[package]
+name = "laravel-feature-snapshots"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Capture deterministic Laravel Rust feature flag snapshots and diffs"
+license = "MIT"
+repository = "https://github.com/byteminus/laravel-feature-snapshots"
+keywords = ["laravel", "feature-flags", "snapshot"]
+categories = ["development-tools"]
+
+[dependencies]
+laravel = { package = "laravel-rust", version = "0.2", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt"] }
