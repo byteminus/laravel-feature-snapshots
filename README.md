@@ -6,7 +6,7 @@ Capture resolved Laravel Rust 0.2 feature flags and compare two snapshots to see
 
 ```toml
 [dependencies]
-laravel-feature-snapshots = { git = "https://github.com/byteminus/laravel-feature-snapshots", tag = "v0.1.0" }
+laravel-feature-snapshots = { git = "https://github.com/byteminus/laravel-feature-snapshots", tag = "v1.0.0" }
 ```
 
 ## Capture typed Laravel flags
